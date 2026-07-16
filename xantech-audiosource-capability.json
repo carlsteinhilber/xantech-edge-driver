@@ -1,0 +1,35 @@
+{
+  "name": "Audio Source Selector",
+  "attributes": {
+    "source": {
+      "schema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "enum": ["pandora", "tivo", "appletv", "cdplayer", "plex"]
+          }
+        },
+        "additionalProperties": false,
+        "required": ["value"]
+      },
+      "setter": "setSource",
+      "enumCommands": []
+    }
+  },
+  "commands": {
+    "setSource": {
+      "name": "setSource",
+      "arguments": [
+        {
+          "name": "source",
+          "optional": false,
+          "schema": {
+            "type": "string",
+            "enum": ["pandora", "tivo", "appletv", "cdplayer", "plex"]
+          }
+        }
+      ]
+    }
+  }
+}

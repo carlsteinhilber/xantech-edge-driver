@@ -1,0 +1,81 @@
+{
+  "dashboard": {
+    "states": [
+      {
+        "label": "{{source.value}}",
+        "alternatives": [
+          { "key": "pandora",   "value": "Pandora",    "type": "active" },
+          { "key": "tivo",      "value": "TiVo",       "type": "active" },
+          { "key": "appletv",   "value": "Apple TV",   "type": "active" },
+          { "key": "cdplayer",  "value": "CD Player",  "type": "active" },
+          { "key": "plex",      "value": "Plex",       "type": "active" }
+        ]
+      }
+    ],
+    "actions": []
+  },
+  "detailView": [
+    {
+      "label": "Audio Source",
+      "displayType": "list",
+      "list": {
+        "command": {
+          "name": "setSource",
+          "alternatives": [
+            { "key": "pandora",   "value": "Pandora",    "type": "active" },
+            { "key": "tivo",      "value": "TiVo",       "type": "active" },
+            { "key": "appletv",   "value": "Apple TV",   "type": "active" },
+            { "key": "cdplayer",  "value": "CD Player",  "type": "active" },
+            { "key": "plex",      "value": "Plex",       "type": "active" }
+          ],
+          "argumentType": "string"
+        },
+        "state": {
+          "value": "source.value",
+          "valueType": "string",
+          "alternatives": [
+            { "key": "pandora",   "value": "Pandora",    "type": "active" },
+            { "key": "tivo",      "value": "TiVo",       "type": "active" },
+            { "key": "appletv",   "value": "Apple TV",   "type": "active" },
+            { "key": "cdplayer",  "value": "CD Player",  "type": "active" },
+            { "key": "plex",      "value": "Plex",       "type": "active" }
+          ]
+        }
+      }
+    }
+  ],
+  "automation": {
+    "conditions": [
+      {
+        "label": "Audio Source is",
+        "displayType": "list",
+        "list": {
+          "alternatives": [
+            { "key": "pandora",   "value": "Pandora"   },
+            { "key": "tivo",      "value": "TiVo"      },
+            { "key": "appletv",   "value": "Apple TV"  },
+            { "key": "cdplayer",  "value": "CD Player" },
+            { "key": "plex",      "value": "Plex"      }
+          ],
+          "value": "source.value",
+          "valueType": "string"
+        }
+      }
+    ],
+    "actions": [
+      {
+        "label": "Set Audio Source to",
+        "displayType": "list",
+        "list": {
+          "alternatives": [
+            { "key": "pandora",   "value": "Pandora"   },
+            { "key": "tivo",      "value": "TiVo"      },
+            { "key": "appletv",   "value": "Apple TV"  },
+            { "key": "cdplayer",  "value": "CD Player" },
+            { "key": "plex",      "value": "Plex"      }
+          ]
+        }
+      }
+    ]
+  }
+}

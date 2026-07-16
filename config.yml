@@ -1,0 +1,5 @@
+name: xantechaudio
+packageKey: xantechaudio
+permissions:
+  lan: {}
+  discovery: {}

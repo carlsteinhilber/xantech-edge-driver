@@ -1,0 +1,14 @@
+name: audiozone
+components:
+  - id: main
+    capabilities:
+      - id: switch
+        version: 1
+      - id: audioVolume
+        version: 1
+      - id: audioMute
+        version: 1
+      - id: your-namespace.audioSourceSelector
+        version: 1
+    categories:
+      - name: Speaker
