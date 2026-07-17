@@ -1,6 +1,9 @@
 # SmartThings Edge Driver — Xantech MRC88 Audio Amplifier
 ## Companion driver to the PyXantech Flask app controller
 
+<table><tr>
+<td valign="top">
+
 A SmartThings Edge driver that exposes each enabled zone of a Xantech MRC88 multi-zone amplifier as a SmartThings device, with full control over power, volume, mute, and source selection.
 
 The driver communicates with a Raspberry Pi or other system running the [PyXantech](https://github.com/carlsteinhilber/pyxantech) Flask app with updated REST API, which in turn interfaces with the Xantech hardware over serial connection. 
@@ -31,6 +34,13 @@ The driver communicates with a Raspberry Pi or other system running the [PyXante
 - **SmartThings Hub V2** (or later) on the same LAN as the PyXantech Pi
 - **SmartThings app** running on a phone or other iOS or Android device
 - **SmartThings developer account** with a channel created
+
+
+</td>
+<td valign="top" align="right">
+<img width="330" src="xantech-driver-card-2026.gif" />
+</td>
+</tr></table>
 
 ---
 

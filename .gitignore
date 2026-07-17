@@ -9,3 +9,6 @@ __pycache__/
 
 # Flask app (lives in a separate project)
 app.py
+
+*.psd
+*.ai
